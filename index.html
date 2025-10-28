@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gadher Mehul- Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        table { 
+            border-collapse: collapse; 
+            width: 100%; 
+            border: 4px solid black;  /* Matches your original border="4" */
+        }
+        th, td { 
+            border: 1px solid black; 
+            padding: 12px; 
+            text-align: left; 
+            vertical-align: top;  /* Aligns lists to top */
+        }
+        th { 
+            background-color: #f2f2f2; 
+            font-weight: bold; 
+            font-size: 18px; 
+        }
+        .subsection { 
+            font-weight: bold; 
+            color: #333; 
+            margin-top: 10px; 
+        }
+        .bullet { 
+            list-style-type: none; 
+            padding-left: 0; 
+        }
+        .bullet li { 
+            margin-bottom: 5px; 
+        }
+        .inline-list { 
+            display: inline; 
+        }
+        .inline-list li { 
+            display: inline; 
+            margin-right: 10px; 
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/projects">Projects</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+        </nav>
+        <marquee><h1>Gadher Mehul</h1></marquee>
+        <p class="tagline">Python Developer</p>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <p> 
+             I am Passionate Python Developer with a Strong Foundation in Python OOP Programing and Expertise in Modern Frameworks Like Django and Flask,I Specialize to Build Backend Application Development and Database Management.
+            </br><br>
+            <table>
+        <!-- Headers spanning all rows -->
+        <tr>
+            <th rowspan="1">Skills</th>
+            <th rowspan="1">Technical Skills</th>
+        </tr>
+        
+        <!-- Single row with content; using <div> for structured lists inside cells -->
+        <tr>
+            <td><div class="subsection">
+                <ul class="bullet">
+                    <li>C++</li>
+                    <li>Python</li>
+                    <li>Django</li>
+                    <li>Machine Learning</li>
+                </div></ul>
+            </td>
+            <td>
+                <div class="subsection">Languages: <ul class="inline-list"><li>C++,Python,SQL</li></ul></div>
+                <div class="subsection">Technologies/Frameworks:<ul class="inline-list"><li>Flask,Django,NumPy,Pandas,Matplotlib,<br>Scikit-learn</li></ul></div>
+                <div class="subsection">Developer Tools:<ul class="inline-list"><li>IDLE,VS Code,Cursor,Replit AI</li></ul></div>
+            </td>
+        </tr>
+    </table> <br>To See what I've been Working on!</br><a href="/projects">Projects</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Gadher Mehul. All rights reserved.</p>
+        <a href="/contact">Get in Touch</a>
+    </footer>
+</body>
+</html>
